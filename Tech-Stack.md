@@ -45,7 +45,7 @@ Welcome to the HelloService wiki!
     ==> The value of this variable will never be cached thread-locally
     ==> Without volatile the code doesn't work correctly with multiple threads
 	
-## 4. String vs StringBuffer vs StringBuilder
+### String vs StringBuffer vs StringBuilder
 	=> String is immutable whereas StringBuffer and StringBuider are mutable classes.
 	=> StringBuffer is thread safe and synchronized whereas StringBuilder is not, 
            thats why StringBuilder is more faster than StringBuffer.
@@ -54,7 +54,7 @@ Welcome to the HelloService wiki!
           else use StringBuffer class.	
 	* JVM string pool
 	
-## 5.  Intermediate operations vs Terminal operations
+### Intermediate operations vs Terminal operations
 	==> Intermediate operations return a stream so we can chain multiple intermediate operations
            without using semicolons. 
 	==> Terminal operations are either void or return a non-stream result.
