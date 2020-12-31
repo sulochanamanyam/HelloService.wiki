@@ -55,7 +55,8 @@ Welcome to the HelloService wiki!
 	* JVM string pool
 	
 ## 5.  Intermediate operations vs Terminal operations
-	==> Intermediate operations return a stream so we can chain multiple intermediate operations without using semicolons. 
+	==> Intermediate operations return a stream so we can chain multiple intermediate operations
+           without using semicolons. 
 	==> Terminal operations are either void or return a non-stream result.
 	
 	* filter, map and sorted are intermediate operations whereas forEach is a terminal operation. 
