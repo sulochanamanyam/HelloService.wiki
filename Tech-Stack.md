@@ -1,5 +1,22 @@
 Welcome to the HelloService wiki!
 # Java
+##  OOPS Principles
+
+	-> Inheritence ==> inherit the features(fields and methods) of another class.
+		==> code reusability.
+	-> Polymorphism ==> to differentiate between entities with the same name efficiently 
+		=> Overloading
+			-> Overloading occurs when two or more methods in one class have the same method name but different parameters.
+		=> Overriding
+			-> Overriding means having two methods with the same method name and parameters
+	-> Encapsulation ==> wrapping up of data under a single unit
+	
+	-> Abstraction  ==> Hiding background  details and showing functionality is known as abstraction
+
+
+	* Composition - Has a relationship
+	* Inheritence - Is a relationship
+## Java 8 Featurs
 1. Lambda Expressions 
      => a new language feature allowing treating actions as objects
 2. Method References   
@@ -16,34 +33,17 @@ Welcome to the HelloService wiki!
      => a special iterator class that allows processing collections of objects in a functional manner
 8. Date API  
      => an improved, immutable JodaTime-inspired Date API
-=====================================================================================================================================
-1. OOPS Principles
 
-	-> Inheritence ==> inherit the features(fields and methods) of another class.
-		==> code reusability.
-	-> Polymorphism ==> to differentiate between entities with the same name efficiently 
-		=> Overloading
-			-> Overloading occurs when two or more methods in one class have the same method name but different parameters.
-		=> Overriding
-			-> Overriding means having two methods with the same method name and parameters
-	-> Encapsulation ==> wrapping up of data under a single unit
-	
-	-> Abstraction  ==> Hiding background  details and showing functionality is known as abstraction
-
-
-	* Composition - Has a relationship
-	* Inheritence - Is a relationship
-
-
-2. How HashMap works
+## 2. How HashMap works
 
 	=> Hashing Principle
 	=> Map.Entry
 	
-3. Volatile ==> The value of this variable will never be cached thread-locally
-	==> Without volatile the code doesn't work correctly with multiple threads
+## 3. Volatile 
+    ==> The value of this variable will never be cached thread-locally
+    ==> Without volatile the code doesn't work correctly with multiple threads
 	
-4. String vs StringBuffer vs StringBuilder
+## 4. String vs StringBuffer vs StringBuilder
 	=> String is immutable whereas StringBuffer and StringBuider are mutable classes.
 	=> StringBuffer is thread safe and synchronized whereas StringBuilder is not, thats why StringBuilder is more faster than StringBuffer.
 	=> String concat + operator internally uses StringBuffer or StringBuilder class.
@@ -51,7 +51,7 @@ Welcome to the HelloService wiki!
 	
 	* JVM string pool
 	
-5.  Intermediate operations vs Terminal operations
+## 5.  Intermediate operations vs Terminal operations
 	==> Intermediate operations return a stream so we can chain multiple intermediate operations without using semicolons. 
 	==> Terminal operations are either void or return a non-stream result.
 	
