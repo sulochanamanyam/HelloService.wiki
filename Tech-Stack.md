@@ -1,6 +1,6 @@
 Welcome to the HelloService wiki!
 # Java
-##  OOPS Principles
+###  OOPS Principles
 
 	-> Inheritence ==> inherit the features(fields and methods) of another class.
 		==> code reusability.
@@ -17,7 +17,7 @@ Welcome to the HelloService wiki!
 
 	* Composition - Has a relationship
 	* Inheritence - Is a relationship
-## Java 8 Featurs
+### Java 8 Featurs
 1. Lambda Expressions 
      => a new language feature allowing treating actions as objects
 2. Method References   
@@ -36,12 +36,12 @@ Welcome to the HelloService wiki!
 8. Date API  
      => an improved, immutable JodaTime-inspired Date API
 
-## 2. How HashMap works
+### How HashMap works
 
 	=> Hashing Principle
 	=> Map.Entry
 	
-## 3. Volatile 
+### Volatile 
     ==> The value of this variable will never be cached thread-locally
     ==> Without volatile the code doesn't work correctly with multiple threads
 	
