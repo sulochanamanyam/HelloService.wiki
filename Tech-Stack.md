@@ -47,10 +47,11 @@ Welcome to the HelloService wiki!
 	
 ## 4. String vs StringBuffer vs StringBuilder
 	=> String is immutable whereas StringBuffer and StringBuider are mutable classes.
-	=> StringBuffer is thread safe and synchronized whereas StringBuilder is not, thats why StringBuilder is more faster than StringBuffer.
+	=> StringBuffer is thread safe and synchronized whereas StringBuilder is not, 
+           thats why StringBuilder is more faster than StringBuffer.
 	=> String concat + operator internally uses StringBuffer or StringBuilder class.
-	=> For String manipulations in non-multi threaded environment, we should use StringBuilder else use StringBuffer class.
-	
+	=> For String manipulations in non-multi threaded environment, we should use StringBuilder
+          else use StringBuffer class.	
 	* JVM string pool
 	
 ## 5.  Intermediate operations vs Terminal operations
