@@ -15,3 +15,7 @@ Spring Boot is an open source Java-based framework used to create a micro Servic
 
 # GitHub
 It offers the distributed version control and source code management functionality of Git
+
+# Logging
+ * Slf4j for logging
+ *  Tools: Kibana, Splunk
