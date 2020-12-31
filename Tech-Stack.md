@@ -6,7 +6,8 @@ Welcome to the HelloService wiki!
 		==> code reusability.
 	-> Polymorphism ==> to differentiate between entities with the same name efficiently 
 		=> Overloading
-			-> Overloading occurs when two or more methods in one class have the same method name but different parameters.
+			-> Overloading occurs when two or more methods in one class have the same method name 
+                           but different parameters.
 		=> Overriding
 			-> Overriding means having two methods with the same method name and parameters
 	-> Encapsulation ==> wrapping up of data under a single unit
@@ -24,7 +25,8 @@ Welcome to the HelloService wiki!
 3. Optional      
 	=> special wrapper class used for expressing optionality
 4. Functional Interface
-      => an interface with maximum one abstract method, implementation can be provided using a Lambda Expression
+      => an interface with maximum one abstract method, 
+         implementation can be provided using a Lambda Expression
 5. Default methods 
      => give us the ability to add full implementations in interfaces besides abstract methods
 6. Nashorn, JavaScript Engine 
