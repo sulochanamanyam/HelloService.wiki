@@ -2,7 +2,7 @@ Welcome to the HelloService wiki!
 # Java
 ###  OOPS Principles
 
-	-> Inheritence ==> inherit the features(fields and methods) of another class.
+	-> Inheritence ==> inherit the features(properties and methods) of another class.
 		==> code reusability.
 	-> Polymorphism ==> to differentiate between entities with the same name efficiently 
 		=> Overloading
