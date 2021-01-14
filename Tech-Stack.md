@@ -7,7 +7,7 @@ Welcome to the HelloService wiki!
 	-> Polymorphism ==> to differentiate between entities with the same name efficiently 
 		=> Overloading
 			-> Overloading occurs when two or more methods in one class have the same method name 
-                           but different parameters.
+                           but different signature.
 		=> Overriding
 			-> Overriding means having two methods with the same method name and parameters
 	-> Encapsulation ==> wrapping up of data under a single unit
