@@ -41,7 +41,3 @@
 		 
 -->` Virtualization vs. containerization`
 	
-	
-	
---> `Commands`	
-	1. kubectl version --client
