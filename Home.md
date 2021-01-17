@@ -4,7 +4,7 @@ Welcome to the Programming wiki!
 	- Java
 	- Microservices
 	- Spring Boot
-	- Swagger
+	- OpenAPI(Swagger)
 
 # Tools
 	- Gradle
