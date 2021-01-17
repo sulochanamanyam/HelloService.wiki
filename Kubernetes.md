@@ -20,7 +20,7 @@
 	• Replication controller: It manages pod replication.
 	• Scheduler: Used for pod scheduling in
    
-# containerization
+# Containerization
   - encapsulating or packaging up software code and all its dependencies so that it can run uniformly and consistently on any infrastructure.   
     ## Benefits
 		 -	Portability
