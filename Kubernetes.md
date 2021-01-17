@@ -1,12 +1,12 @@
 
 # Kubernetes
+   `Kubernetes`, also known as K8s, is an open-source system for automating deployment, scaling, and management of containerized applications.
+   - Planet Scale -> Kubernetes can scale without increasing your ops team
+   - Run K8s Anywhere -> on-premises, hybrid, or public cloud infrastructure
 
---> Kubernetes, also known as K8s, is an open-source system for automating deployment, scaling, and management of containerized applications.
-   = Planet Scale -> Kubernetes can scale without increasing your ops team
-   = Run K8s Anywhere -> on-premises, hybrid, or public cloud infrastructure
-
---> ETCD(/etc distributed) -> A distributed, reliable key-value store for the most critical data of a distributed system   
---> Key points of Kubernetes architecture. 
+# ETCD(/etc distributed) 
+   - A distributed, reliable key-value store for the most critical data of a distributed system   
+# Key points of Kubernetes architecture. 
 	• Cluster: Set of nodes grouped together.
 	• Node: It is a  worker machine physical or virtual
 	• Pod: These are the group of containers.
@@ -20,8 +20,9 @@
 	• Replication controller: It manages pod replication.
 	• Scheduler: Used for pod scheduling in
    
---> containerization encapsulating or packaging up software code and all its dependencies so that it can run uniformly and consistently on any infrastructure.   
-   = Benefits
+# containerization
+  - encapsulating or packaging up software code and all its dependencies so that it can run uniformly and consistently on any infrastructure.   
+    ## Benefits
 		 -	Portability
 		 -	Agility
 		 -	Speed
@@ -29,7 +30,7 @@
 		 -	Efficiency
 		 -	Ease of management
 		 -	Security
-	= Container Management Softwares
+      ## Container Management Softwares
 		 - Amazon Elastic Container Service
 		 - Amazon Elastic Kubernetes Service 
 		 - AWS Fargate
@@ -38,9 +39,9 @@
 		 - IBM Cloud Kubernetes Service		 
 		 - Azure Kubernetes Service
 		 
---> Virtualization vs. containerization
+-->` Virtualization vs. containerization`
 	
 	
 	
---> Commands	
+--> `Commands`	
 	1. kubectl version --client
