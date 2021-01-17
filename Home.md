@@ -16,4 +16,11 @@ Welcome to the Programming wiki!
 	- MySql
 	- Oracle
 	- Postgress
+
+# Cloud 
+	- PCF
+	- AWS
+	- Azure
+	- Google Cloud
+	- Openshift
  
