@@ -1,12 +1,13 @@
 Welcome to the Programming wiki!
+***
+# Languages
+	- Java
+	- Microservices
+	- Spring Boot
+	- Swagger
 
-Java
-Microservices
-Spring Boot
-Swagger
-
-Tools
-	- Gradle
-	- GitHub
-	- Logging: Slf4j , Logback
-	- Kibana, Splunk
+# Tools
+	- Gradle 
+	- GitHub 
+	- Logging: Slf4j , Logback 
+	- Kibana, Splunk 
