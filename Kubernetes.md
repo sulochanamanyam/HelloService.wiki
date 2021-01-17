@@ -1,32 +1,3 @@
-# Kubernetes Certification
-1. Certified Kubernetes Administrator (CKA)
-2. Certified Kubernetes Application Developer (CKAD)
-3. Certified Kubernetes Security Specialist (CKS)
-
-Coupon Code for 15% : DEVOPS15 
-
-# Exam curriculum
-13% – Core Concepts
-18% – Configuration
-10% – Multi-Container Pods
-18% – Observability
-20% – Pod Design
-13% – Services & Networking
-8% – State Persistence
-
--- design, build, configure, and expose cloud native applications for Kubernetes.
--- YAML Language
-
-Shortcuts:
-	po 		- for PODs
-	rs 		- for ReplicaSets
-	deploy	- for Deployments
-	svc 	- for Services
-	ns 		- for Namespaces
-	netpol	- for Network policies
-	pv		- for Persistent Volumes
-	pvc		- for PersistentVolumeClaims
-	sa		- for service accounts
 
 # Kubernetes
 
