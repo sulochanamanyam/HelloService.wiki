@@ -17,7 +17,23 @@ Welcome to the HelloService wiki!
 
 	* Composition - Has a relationship
 	* Inheritence - Is a relationship
-### Java 8 Featurs
+
+### Java Varaibles
+* Instance Variables (Non-Static Fields)
+* Class Variables (Static Fields)
+* Local Variables S
+* Parameters 
+
+### Naming Conventions
+### Data Types 
+    * Primitives Data Types
+    * Wrapper Classes
+### Control Flow Statements
+
+### Access Modifiers
+### Initialization Blocks
+
+### Java 8 Features
 1. Lambda Expressions 
      => a new language feature allowing treating actions as objects
 2. Method References   
