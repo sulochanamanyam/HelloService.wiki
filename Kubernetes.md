@@ -40,4 +40,16 @@
 		 - Azure Kubernetes Service
 		 
 -->` Virtualization vs. containerization`
+
+## Kubernetes ConfigMap
+
+ apiVersion: v1
+ kind: ConfigMap
+ metadata:
+  name: customer1
+ data:
+  TEXT1: Customer1_Company
+  TEXT2: Welcomes You
+
+Command:  kubectl create -f customer1-configmap.yaml
 	
