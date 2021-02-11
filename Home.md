@@ -2,8 +2,7 @@ Welcome to the Programming wiki!
 ***
 # Languages
 	- Java
-	- Microservices
-	- Spring Boot
+	- Spring Boot,Microservices
 	- OpenAPI(Swagger)
 
 # Tools
