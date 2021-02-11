@@ -50,6 +50,13 @@ Welcome to the HelloService wiki!
           else use StringBuffer class.	
 	* JVM string pool
 ## Exceptional Handling
+  
+  --> Error vs Exception
+
+  * **Error**: An Error indicates serious problem that a reasonable application should not try to catch.
+  * **Exception**: Exception indicates conditions that a reasonable application might try to catch.
+
+  --> Keywords:  Try, catch, finally, Throw, Throws, Throwable
 ## File System
 ## Multi Threading
    ### Volatile 
