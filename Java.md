@@ -61,7 +61,9 @@ Welcome to the HelloService wiki!
   --> Keywords:  Try, catch, Throw, Throws and finally
 
   --> Custom Exceptional Handling
-
+## Java Object Class
+ --> [Java Object Class](https://www.geeksforgeeks.org/object-class-in-java/)
+ --> Swallow Copy vs Deep Copy in java
 ## File System
 [Java File](https://www.geeksforgeeks.org/file-handling-in-java-with-crud-operations/)
 ## Multi Threading
