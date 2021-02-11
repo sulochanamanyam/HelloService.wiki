@@ -52,8 +52,17 @@ Welcome to the HelloService wiki!
 ## Exceptional Handling
 ## File System
 ## Multi Threading
+   ### Volatile 
+    ==> The value of this variable will never be cached thread-locally
+    ==> Without volatile the code doesn't work correctly with multiple threads
+	
+
 ## Collections
- 
+ ###  How HashMap works
+
+	=> Hashing Principle
+	=> Map.Entry
+	
 ### Java 8 Features
 1. Lambda Expressions 
      => a new language feature allowing treating actions as objects
@@ -72,17 +81,6 @@ Welcome to the HelloService wiki!
      => a special iterator class that allows processing collections of objects in a functional manner
 8. Date API  
      => an improved, immutable JodaTime-inspired Date API
-
-### How HashMap works
-
-	=> Hashing Principle
-	=> Map.Entry
-	
-### Volatile 
-    ==> The value of this variable will never be cached thread-locally
-    ==> Without volatile the code doesn't work correctly with multiple threads
-	
-
 	
 ### Intermediate operations vs Terminal operations
 	==> Intermediate operations return a stream so we can chain multiple intermediate operations
@@ -90,13 +88,6 @@ Welcome to the HelloService wiki!
 	==> Terminal operations are either void or return a non-stream result.
 	
 	* filter, map and sorted are intermediate operations whereas forEach is a terminal operation. 
-# Spring Boot
-Spring Boot is an open source Java-based framework used to create a micro Service. It is developed by Pivotal Team and is used to build stand-alone and production ready spring applications.  
-  ## features
-* starter dependencies to simplify build and application configuration
-* Embedded server to avoid complexity in application deployment
-* Metrics, Health check, and externalized configuration
-* Automatic config for Spring functionality
 
 # Swagger
  Swagger is an Interface Description Language for describing RESTful APIs expressed using JSON. Swagger is used together with a set of open-source software tools to design, build, document and use RESTful web services. Swagger includes automated documentation, code generation, and test-case generation.
