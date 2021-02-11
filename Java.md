@@ -25,7 +25,7 @@ Welcome to the HelloService wiki!
 * Parameters 
 
 ### Naming Conventions
-    ![Naming Conventions]( https://github.com/sulochanamanyam/HelloService/blob/master/Java%20Naming%20Conventions.png)
+   ![](https://github.com/sulochanamanyam/HelloService/blob/master/JavaNC.png)
     
 ### Data Types 
     * Primitives Data Types
