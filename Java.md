@@ -21,7 +21,7 @@ Welcome to the HelloService wiki!
 ### Java Varaibles
 * Instance Variables (Non-Static Fields)
 * Class Variables (Static Fields)
-* Local Variables S
+* Local Variables
 * Parameters 
 
 ### Naming Conventions
@@ -29,10 +29,31 @@ Welcome to the HelloService wiki!
     * Primitives Data Types
     * Wrapper Classes
 ### Control Flow Statements
-
+    * if, if-else
+    * while, do-while, for, for-each
+    * Switch Case
 ### Access Modifiers
+    * Default – No keyword required
+    * Private
+    * Protected
+    * Public
 ### Initialization Blocks
+   * IIB
+   * SIB
 
+### String vs StringBuffer vs StringBuilder
+	=> String is immutable whereas StringBuffer and StringBuider are mutable classes.
+	=> StringBuffer is thread safe and synchronized whereas StringBuilder is not, 
+           thats why StringBuilder is more faster than StringBuffer.
+	=> String concat + operator internally uses StringBuffer or StringBuilder class.
+	=> For String manipulations in non-multi threaded environment, we should use StringBuilder
+          else use StringBuffer class.	
+	* JVM string pool
+## Exceptional Handling
+## File System
+## Multi Threading
+## Collections
+ 
 ### Java 8 Features
 1. Lambda Expressions 
      => a new language feature allowing treating actions as objects
@@ -61,14 +82,7 @@ Welcome to the HelloService wiki!
     ==> The value of this variable will never be cached thread-locally
     ==> Without volatile the code doesn't work correctly with multiple threads
 	
-### String vs StringBuffer vs StringBuilder
-	=> String is immutable whereas StringBuffer and StringBuider are mutable classes.
-	=> StringBuffer is thread safe and synchronized whereas StringBuilder is not, 
-           thats why StringBuilder is more faster than StringBuffer.
-	=> String concat + operator internally uses StringBuffer or StringBuilder class.
-	=> For String manipulations in non-multi threaded environment, we should use StringBuilder
-          else use StringBuffer class.	
-	* JVM string pool
+
 	
 ### Intermediate operations vs Terminal operations
 	==> Intermediate operations return a stream so we can chain multiple intermediate operations
