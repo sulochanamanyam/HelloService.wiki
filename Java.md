@@ -56,7 +56,7 @@ Welcome to the HelloService wiki!
   * **Error**: An Error indicates serious problem that a reasonable application should not try to catch.
   * **Exception**: Exception indicates conditions that a reasonable application might try to catch.
 
-  --> Keywords:  Try, catch, finally, Throw, Throws, Throwable
+  --> Keywords:  Try, catch, Throw, Throws and finally
 ## File System
 ## Multi Threading
    ### Volatile 
