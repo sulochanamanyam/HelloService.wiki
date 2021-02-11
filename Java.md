@@ -70,15 +70,9 @@ Welcome to the HelloService wiki!
 	
 
 ## Collections
- * ArrayList
- * LinkedList
- * Vector
- * HashSet
- * LinkedHashSet
- * TreeSet
- * HashMap
- * TreeMap
- * LinkedHashMap
+ * List, ArrayList, LinkedList, Vector
+ * HashSet, LinkedHashSet, TreeSet
+ * HashMap, TreeMap, LinkedHashMap
  * Hashtable
  * Iterator and ListIterator
  * Comparable and Comparator
