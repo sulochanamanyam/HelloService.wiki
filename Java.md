@@ -59,6 +59,9 @@ Welcome to the HelloService wiki!
   * **Exception**: Exception indicates conditions that a reasonable application might try to catch.
 
   --> Keywords:  Try, catch, Throw, Throws and finally
+
+  --> Custom Exceptional Handling
+
 ## File System
 ## Multi Threading
    ### Volatile 
