@@ -78,9 +78,14 @@ Any group of individual objects which are represented as a single unit is known 
 advantages 💯 1 Consistent API 
                2 Reduces programming effort
                3 Reduces programming effort
-* List, ArrayList, LinkedList
- * HashSet, LinkedHashSet, TreeSet
- * HashMap, TreeMap, LinkedHashMap
+* List: This interface is dedicated to the data of the list type in which we can store all the ordered collection of the objects
+ArrayList : The size of an ArrayList is increased automatically if the collection grows or shrinks if the objects are removed from the collection. Java ArrayList allows us to randomly access the list. ArrayList can not be used for primitive types, like int, char, etc. We will need a wrapper class for such cases. 
+, LinkedList
+ * HashSet: The HashSet class is an inherent implementation of the hash table data structure. The objects that we insert into the HashSet do not guarantee to be inserted in the same order. The objects are inserted based on their hashcode. This class also allows the insertion of NULL elements.
+LinkedHashSet:A LinkedHashSet is very similar to a HashSet. The difference is that this uses a doubly linked list to store the data and retains the ordering of the elements. 
+TreeSet
+ * HashMap:HashMap is similar to the HashTable, but it is unsynchronized. It allows to store the null keys as well, but there should be only one null key object and there can be any number of null values.  This class makes no guarantees as to the order of the map. To use this class and its methods, you need to import java.util.HashMap package or its superclass.
+, TreeMap, LinkedHashMap
  * Hashtable
  * Iterator and ListIterator
  * Comparable and Comparator
