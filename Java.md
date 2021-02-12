@@ -74,7 +74,11 @@ Welcome to the HelloService wiki!
 	
 
 ## Collections
- * List, ArrayList, LinkedList
+Any group of individual objects which are represented as a single unit is known as the collection of the objects. In Java, a separate framework named the “Collection Framework” has been defined in JDK 1.2 which holds all the collection classes and interface in it.
+advantages 💯 1 Consistent API 
+               2 Reduces programming effort
+               3 Reduces programming effort
+* List, ArrayList, LinkedList
  * HashSet, LinkedHashSet, TreeSet
  * HashMap, TreeMap, LinkedHashMap
  * Hashtable
