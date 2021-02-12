@@ -108,7 +108,9 @@ Welcome to the HelloService wiki!
 ### Intermediate operations vs Terminal operations
 	==> Intermediate operations return a stream so we can chain multiple intermediate operations
            without using semicolons. 
+ex:laptopList.sort((p1, p2) -> p1.compareTo(p2));
 	==> Terminal operations are either void or return a non-stream result.
 	
 	* filter, map and sorted are intermediate operations whereas forEach is a terminal operation. 
+    ex:laptopList.forEach(a -> {
 
