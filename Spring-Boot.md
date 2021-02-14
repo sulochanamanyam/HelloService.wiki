@@ -21,7 +21,7 @@
 
 ### Authentication
 * With a username and password (also called basic authentication)
-* With a secret token(oAuth)
+* With a secret token (oAuth)
 ## HTTP Status Codes And Error Messages
 
 # Spring Boot
