@@ -32,6 +32,11 @@
 * 404, NOT FOUND − states that the method is not available.
 * 500, INTERNAL SERVER ERROR − states that the server has thrown some exception while executing the method.
 
+ 1. Informational responses (100–199)
+1.  Successful responses (200–299)
+1.  Redirects (300–399)
+1.  Client errors (400–499)
+1.  Server errors (500–599)
 # Spring Boot
 Spring Boot is an open source Java-based framework used to create a micro Service. It is developed by Pivotal Team and is used to build stand-alone and production ready spring applications.  
   ## features
