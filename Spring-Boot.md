@@ -37,6 +37,9 @@
 1.  Redirects (300–399)
 1.  Client errors (400–499)
 1.  Server errors (500–599)
+
+## Spring Profiles: 
+* Spring Profiles  segregate application configuration based on environments
 # Spring Boot
 Spring Boot is an open source Java-based framework used to create a micro Service. It is developed by Pivotal Team and is used to build stand-alone and production ready spring applications.  
   ## features
