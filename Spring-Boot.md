@@ -1,3 +1,6 @@
+# Webservices
+  * Soap
+  * REST
 # REST API:
 **_REST_**: Representational State Transfer
 **_API_**:  Application programming interface
@@ -16,6 +19,10 @@
 * The headers
 * The data (or body)
 
+### Authentication
+* With a username and password (also called basic authentication)
+* With a secret token
+## HTTP Status Codes And Error Messages
 
 # Spring Boot
 Spring Boot is an open source Java-based framework used to create a micro Service. It is developed by Pivotal Team and is used to build stand-alone and production ready spring applications.  
