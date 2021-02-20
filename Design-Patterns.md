@@ -4,3 +4,4 @@
    * Define static instance variable
    * Define private Constructor
    * Define a public static method to return the instance of the class
+     Note: To make sure only one thread will access this method, use synchronized keyword for the method
