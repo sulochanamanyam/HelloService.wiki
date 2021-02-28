@@ -122,6 +122,33 @@ TreeSet
 ### Intermediate operations vs Terminal operations
 	==> Intermediate operations return a stream so we can chain multiple intermediate operations
            without using semicolons. 
+       ==> Intermediate Operations are:
+
+	filter(Predicate<T>)
+	map(Function<T>)
+	flatMap(Function<T>)
+	sorted(Comparator<T>)
+	peek(Consumer<T>)
+	distinct()
+	limit(long n)
+	skip(long n)
+	Terminal operations produces a non-stream (cannot be chained) result such as primitive value, a collection or no value at all.
+
+Terminal Operations are:
+
+	forEach
+	forEachOrdered
+	toArray
+	reduce
+	collect
+	min
+	max
+	count
+	anyMatch
+	allMatch
+	noneMatch
+	findFirst    
+	findAny
 ex:laptopList.sort((p1, p2) -> p1.compareTo(p2));
 	==> Terminal operations are either void or return a non-stream result.
 	
