@@ -132,7 +132,7 @@ TreeSet
 	distinct()
 	limit(long n)
 	skip(long n)
-	Terminal operations produces a non-stream (cannot be chained) result such as primitive value, a collection or no value at all.
+	Terminal operations produces a non-stream result such as primitive value, a collection or no value at all.
 
 Terminal Operations are:
 
