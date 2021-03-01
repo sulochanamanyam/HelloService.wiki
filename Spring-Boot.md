@@ -43,7 +43,14 @@
 # Spring Boot
 Spring Boot is an open source Java-based framework used to create a micro Service. It is developed by Pivotal Team and is used to build stand-alone and production ready spring applications.  
   ## features
-* starter dependencies to simplify build and application configuration
-* Embedded server to avoid complexity in application deployment
-* Metrics, Health check, and externalized configuration
-* Automatic config for Spring functionality
+Create stand-alone Spring applications
+
+Embed Tomcat, Jetty or Undertow directly (no need to deploy WAR files)
+
+Provide opinionated 'starter' dependencies to simplify your build configuration
+
+Automatically configure Spring and 3rd party libraries whenever possible
+
+Provide production-ready features such as metrics, health checks, and externalized configuration
+
+Absolutely no code generation and no requirement for XML configuration
