@@ -68,6 +68,7 @@ Welcome to the HelloService wiki!
     * clone() : It returns a new object that is exactly the same as this object.
     * finalize() method : This method is called just before an object is garbage collection to determine  no more references to the object
     * equals(): Compares the given object to “this” object
+    * wait, notify, notifyall
  * Swallow Copy vs Deep Copy in java
 ## File System
 [Java File](https://www.geeksforgeeks.org/file-handling-in-java-with-crud-operations/)
